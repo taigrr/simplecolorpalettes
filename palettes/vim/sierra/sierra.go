@@ -1,3 +1,4 @@
+// Package sierra contains the color palette from the sierra vim-airline theme.
 package sierra
 
 import (

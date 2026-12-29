@@ -1,3 +1,4 @@
+// Package ayu_dark contains the color palette from the ayu_dark vim-airline theme.
 package ayu_dark
 
 import (

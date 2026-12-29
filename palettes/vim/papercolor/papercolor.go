@@ -1,3 +1,4 @@
+// Package papercolor contains the color palette from the papercolor vim-airline theme.
 package papercolor
 
 import (

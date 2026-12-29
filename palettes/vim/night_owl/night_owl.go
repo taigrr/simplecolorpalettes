@@ -1,3 +1,4 @@
+// Package night_owl contains the color palette from the night_owl vim-airline theme.
 package night_owl
 
 import (

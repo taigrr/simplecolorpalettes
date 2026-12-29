@@ -1,3 +1,4 @@
+// Package dark_minimal contains the color palette from the dark_minimal vim-airline theme.
 package dark_minimal
 
 import (

@@ -1,3 +1,4 @@
+// Package kolor contains the color palette from the kolor vim-airline theme.
 package kolor
 
 import (

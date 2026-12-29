@@ -1,3 +1,4 @@
+// Package murmur contains the color palette from the murmur vim-airline theme.
 package murmur
 
 import (

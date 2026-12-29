@@ -1,3 +1,4 @@
+// Package hybridline contains the color palette from the hybridline vim-airline theme.
 package hybridline
 
 import (

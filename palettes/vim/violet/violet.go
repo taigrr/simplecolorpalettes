@@ -1,3 +1,4 @@
+// Package violet contains the color palette from the violet vim-airline theme.
 package violet
 
 import (

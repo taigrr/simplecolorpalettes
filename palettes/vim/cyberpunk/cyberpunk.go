@@ -1,3 +1,4 @@
+// Package cyberpunk contains the color palette from the cyberpunk vim-airline theme.
 package cyberpunk
 
 import (

@@ -1,3 +1,4 @@
+// Package term_light contains the color palette from the term_light vim-airline theme.
 package term_light
 
 import (

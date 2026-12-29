@@ -1,3 +1,4 @@
+// Package soda contains the color palette from the soda vim-airline theme.
 package soda
 
 import (

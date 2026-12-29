@@ -1,3 +1,4 @@
+// Package behelit contains the color palette from the behelit vim-airline theme.
 package behelit
 
 import (

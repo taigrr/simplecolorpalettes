@@ -1,3 +1,4 @@
+// Package molokai contains the color palette from the molokai vim-airline theme.
 package molokai
 
 import (

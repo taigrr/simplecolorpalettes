@@ -1,3 +1,4 @@
+// Package angr contains the color palette from the angr vim-airline theme.
 package angr
 
 import (

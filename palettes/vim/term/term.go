@@ -1,3 +1,4 @@
+// Package term contains the color palette from the term vim-airline theme.
 package term
 
 import (

@@ -1,3 +1,4 @@
+// Package minimalist contains the color palette from the minimalist vim-airline theme.
 package minimalist
 
 import (

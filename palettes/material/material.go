@@ -1,3 +1,5 @@
+// Package material contains material palettes sourced from
+// material.io: https://material.io/design/color/the-color-system.html#tools-for-picking-colors
 package material
 
 import (
@@ -5,9 +7,6 @@ import (
 
 	"github.com/taigrr/simplecolorpalettes/simplecolor"
 )
-
-// The names and hex values for the material palettes are sourced from
-// material.io: https://material.io/design/color/the-color-system.html#tools-for-picking-colors
 
 var (
 	red = simplecolor.NamedPalette{
@@ -191,7 +190,6 @@ func GetColorsForShade(shade string) (colors simplecolor.SimplePalette) {
 	return
 }
 
-// Parameter must be one of the following:
 func GetShadesForColorName(color ColorName) (colors simplecolor.SimplePalette) {
 	if c, ok := spectrum[color]; ok {
 		for _, cp := range c {

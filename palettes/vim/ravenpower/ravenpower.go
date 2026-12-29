@@ -1,3 +1,4 @@
+// Package ravenpower contains the color palette from the ravenpower vim-airline theme.
 package ravenpower
 
 import (

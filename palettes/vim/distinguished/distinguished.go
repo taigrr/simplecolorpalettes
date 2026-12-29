@@ -1,3 +1,4 @@
+// Package distinguished contains the color palette from the distinguished vim-airline theme.
 package distinguished
 
 import (

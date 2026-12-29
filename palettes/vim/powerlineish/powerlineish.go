@@ -1,3 +1,4 @@
+// Package powerlineish contains the color palette from the powerlineish vim-airline theme.
 package powerlineish
 
 import (

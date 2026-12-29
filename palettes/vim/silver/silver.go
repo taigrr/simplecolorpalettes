@@ -1,3 +1,4 @@
+// Package silver contains the color palette from the silver vim-airline theme.
 package silver
 
 import (

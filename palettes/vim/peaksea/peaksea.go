@@ -1,3 +1,4 @@
+// Package peaksea contains the color palette from the peaksea vim-airline theme.
 package peaksea
 
 import (

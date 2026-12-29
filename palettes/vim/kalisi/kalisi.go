@@ -1,3 +1,4 @@
+// Package kalisi contains the color palette from the kalisi vim-airline theme.
 package kalisi
 
 import (

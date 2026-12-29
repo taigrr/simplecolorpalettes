@@ -1,3 +1,5 @@
+// Command testprint renders the luna palette as extended ANSI color swatches
+// in the terminal.
 package main
 
 import (

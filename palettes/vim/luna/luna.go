@@ -1,3 +1,4 @@
+// Package luna contains the color palette from the luna vim-airline theme.
 package luna
 
 import (

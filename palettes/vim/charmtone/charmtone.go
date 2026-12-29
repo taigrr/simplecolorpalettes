@@ -1,3 +1,4 @@
+// Package charmtone contains the color palette from the charmtone vim-airline theme.
 package charmtone
 
 import (

@@ -1,3 +1,4 @@
+// Package owo contains the color palette from the owo vim-airline theme.
 package owo
 
 import (

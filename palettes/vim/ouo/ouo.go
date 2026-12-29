@@ -1,3 +1,4 @@
+// Package ouo contains the color palette from the ouo vim-airline theme.
 package ouo
 
 import (

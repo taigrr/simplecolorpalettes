@@ -1,3 +1,4 @@
+// Package alduin contains the color palette from the alduin vim-airline theme.
 package alduin
 
 import (

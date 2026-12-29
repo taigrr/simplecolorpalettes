@@ -1,3 +1,4 @@
+// Package serene contains the color palette from the serene vim-airline theme.
 package serene
 
 import (

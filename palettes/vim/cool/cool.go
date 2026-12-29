@@ -1,3 +1,4 @@
+// Package cool contains the color palette from the cool vim-airline theme.
 package cool
 
 import (

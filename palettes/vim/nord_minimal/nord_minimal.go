@@ -1,3 +1,4 @@
+// Package nord_minimal contains the color palette from the nord_minimal vim-airline theme.
 package nord_minimal
 
 import (

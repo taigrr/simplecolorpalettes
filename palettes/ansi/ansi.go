@@ -1,8 +1,9 @@
+// Package ansi contains the SimplePalette for all ansi colors
 package ansi
 
 import "github.com/taigrr/simplecolorpalettes/simplecolor"
 
-// Extended ANSI colors (0-255).
+// Ansi (extended) colors (0-255).
 var Ansi = simplecolor.SimplePalette{
 	0x000000, 0x800000, 0x008000, 0x808000, 0x000080, 0x800080, 0x008080,
 	0xC0C0C0, 0x808080, 0xFF0000, 0x00FF00, 0xFFFF00, 0x0000FF, 0xFF00FF,

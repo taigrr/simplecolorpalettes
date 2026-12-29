@@ -1,3 +1,4 @@
+// Package badwolf contains the color palette from the badwolf vim-airline theme.
 package badwolf
 
 import (

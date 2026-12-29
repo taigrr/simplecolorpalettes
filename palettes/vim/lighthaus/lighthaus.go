@@ -1,3 +1,4 @@
+// Package lighthaus contains the color palette from the lighthaus vim-airline theme.
 package lighthaus
 
 import (

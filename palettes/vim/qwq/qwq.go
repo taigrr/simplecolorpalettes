@@ -1,3 +1,4 @@
+// Package qwq contains the color palette from the qwq vim-airline theme.
 package qwq
 
 import (

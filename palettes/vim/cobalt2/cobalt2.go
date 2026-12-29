@@ -1,3 +1,4 @@
+// Package cobalt2 contains the color palette from the cobalt2 vim-airline theme.
 package cobalt2
 
 import (

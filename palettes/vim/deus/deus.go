@@ -1,3 +1,4 @@
+// Package deus contains the color palette from the deus vim-airline theme.
 package deus
 
 import (

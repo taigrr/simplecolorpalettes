@@ -1,3 +1,4 @@
+// Package onedark contains the color palette from the onedark vim-airline theme.
 package onedark
 
 import (

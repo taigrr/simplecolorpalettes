@@ -1,3 +1,4 @@
+// Package light contains the color palette from the light vim-airline theme.
 package light
 
 import (

@@ -1,3 +1,4 @@
+// Package laederon contains the color palette from the laederon vim-airline theme.
 package laederon
 
 import (

@@ -1,3 +1,4 @@
+// Package supernova contains the color palette from the supernova vim-airline theme.
 package supernova
 
 import (

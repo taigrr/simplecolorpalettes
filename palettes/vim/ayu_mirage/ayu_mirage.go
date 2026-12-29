@@ -1,3 +1,4 @@
+// Package ayu_mirage contains the color palette from the ayu_mirage vim-airline theme.
 package ayu_mirage
 
 import (

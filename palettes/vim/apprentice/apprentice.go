@@ -1,3 +1,4 @@
+// Package apprentice contains the color palette from the apprentice vim-airline theme.
 package apprentice
 
 import (

@@ -1,3 +1,4 @@
+// Package xtermlight contains the color palette from the xtermlight vim-airline theme.
 package xtermlight
 
 import (

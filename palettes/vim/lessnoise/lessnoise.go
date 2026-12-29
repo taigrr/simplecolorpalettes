@@ -1,3 +1,4 @@
+// Package lessnoise contains the color palette from the lessnoise vim-airline theme.
 package lessnoise
 
 import (

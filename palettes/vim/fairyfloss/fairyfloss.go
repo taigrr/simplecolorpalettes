@@ -1,3 +1,4 @@
+// Package fairyfloss contains the color palette from the fairyfloss vim-airline theme.
 package fairyfloss
 
 import (

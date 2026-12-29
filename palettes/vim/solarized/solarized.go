@@ -1,3 +1,4 @@
+// Package solarized contains the color palette from the solarized vim-airline theme.
 package solarized
 
 import (

@@ -1,3 +1,4 @@
+// Package jellybeans contains the color palette from the jellybeans vim-airline theme.
 package jellybeans
 
 import (

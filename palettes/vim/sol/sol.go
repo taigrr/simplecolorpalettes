@@ -1,3 +1,4 @@
+// Package sol contains the color palette from the sol vim-airline theme.
 package sol
 
 import (

@@ -1,3 +1,4 @@
+// Package google_dark contains the color palette from the google_dark vim-airline theme.
 package google_dark
 
 import (

@@ -1,3 +1,4 @@
+// Package bubblegum contains the color palette from the bubblegum vim-airline theme.
 package bubblegum
 
 import (

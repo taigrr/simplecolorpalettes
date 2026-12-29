@@ -1,3 +1,4 @@
+// Package selenized_bw contains the color palette from the selenized_bw vim-airline theme.
 package selenized_bw
 
 import (

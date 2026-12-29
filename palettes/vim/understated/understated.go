@@ -1,3 +1,4 @@
+// Package understated contains the color palette from the understated vim-airline theme.
 package understated
 
 import (

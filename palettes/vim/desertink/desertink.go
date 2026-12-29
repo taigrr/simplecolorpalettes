@@ -1,3 +1,4 @@
+// Package desertink contains the color palette from the desertink vim-airline theme.
 package desertink
 
 import (

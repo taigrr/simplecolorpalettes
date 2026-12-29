@@ -1,3 +1,5 @@
+// Package simplecolor provides color palette types and helpers for converting,
+// sorting, and mapping colors between hex, RGB, ANSI, and OKLCH spaces.
 package simplecolor
 
 import (

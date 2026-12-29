@@ -1,3 +1,4 @@
+// Package seagull contains the color palette from the seagull vim-airline theme.
 package seagull
 
 import (

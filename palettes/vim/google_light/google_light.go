@@ -1,3 +1,4 @@
+// Package google_light contains the color palette from the google_light vim-airline theme.
 package google_light
 
 import (

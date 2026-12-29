@@ -1,3 +1,4 @@
+// Package selenized contains the color palette from the selenized vim-airline theme.
 package selenized
 
 import (

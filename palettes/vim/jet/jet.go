@@ -1,3 +1,4 @@
+// Package jet contains the color palette from the jet vim-airline theme.
 package jet
 
 import (

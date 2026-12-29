@@ -1,3 +1,4 @@
+// Package wombat contains the color palette from the wombat vim-airline theme.
 package wombat
 
 import (

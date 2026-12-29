@@ -1,3 +1,4 @@
+// Package simple contains the color palette from the simple vim-airline theme.
 package simple
 
 import (

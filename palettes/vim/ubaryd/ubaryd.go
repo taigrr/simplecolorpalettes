@@ -1,3 +1,4 @@
+// Package ubaryd contains the color palette from the ubaryd vim-airline theme.
 package ubaryd
 
 import (

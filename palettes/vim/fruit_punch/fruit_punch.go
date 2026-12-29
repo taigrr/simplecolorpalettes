@@ -1,3 +1,4 @@
+// Package fruit_punch contains the color palette from the fruit_punch vim-airline theme.
 package fruit_punch
 
 import (

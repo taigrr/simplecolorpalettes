@@ -1,3 +1,4 @@
+// Package raven contains the color palette from the raven vim-airline theme.
 package raven
 
 import (

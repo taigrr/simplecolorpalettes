@@ -1,3 +1,4 @@
+// Package durant contains the color palette from the durant vim-airline theme.
 package durant
 
 import (

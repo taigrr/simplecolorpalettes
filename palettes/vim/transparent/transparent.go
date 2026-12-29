@@ -1,3 +1,4 @@
+// Package transparent contains the color palette from the transparent vim-airline theme.
 package transparent
 
 import (

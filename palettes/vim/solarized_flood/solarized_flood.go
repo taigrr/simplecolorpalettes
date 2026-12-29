@@ -1,3 +1,4 @@
+// Package solarized_flood contains the color palette from the solarized_flood vim-airline theme.
 package solarized_flood
 
 import (
